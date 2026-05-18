@@ -167,7 +167,7 @@ export function DemoThree() {
 
   const slideVariants = {
     enter: (dir: number) => ({ x: dir > 0 ? 120 : -120, opacity: 0 }),
-    center: { x: 0, opacity: 1, transition: { type: "spring", stiffness: 280, damping: 28 } },
+    center: { x: 0, opacity: 1, transition: { type: "spring" as const, stiffness: 280, damping: 28 } },
     exit: (dir: number) => ({ x: dir > 0 ? -120 : 120, opacity: 0, transition: { duration: 0.22 } }),
   };
 

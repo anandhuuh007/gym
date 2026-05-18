@@ -69,7 +69,7 @@ export function ProductRevealCard({
       y: -8,
       filter: "blur(0px)",
       transition: { 
-        type: "spring", 
+        type: "spring" as const, 
         stiffness: 300, 
         damping: 30,
         mass: 0.8,
@@ -93,7 +93,7 @@ export function ProductRevealCard({
       opacity: 1,
       filter: "blur(0px)",
       transition: {
-        type: "spring",
+        type: "spring" as const,
         stiffness: 400,
         damping: 28,
         mass: 0.6,
@@ -114,7 +114,7 @@ export function ProductRevealCard({
       y: 0,
       scale: 1,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         stiffness: 400,
         damping: 25,
         mass: 0.5,
@@ -128,7 +128,7 @@ export function ProductRevealCard({
       scale: 1.05, 
       y: -2,
       transition: { 
-        type: "spring", 
+        type: "spring" as const, 
         stiffness: 400, 
         damping: 25 
       }
@@ -143,7 +143,7 @@ export function ProductRevealCard({
       rotate: [0, 10, -10, 0],
       transition: { 
         duration: 0.5,
-        ease: "easeInOut"
+        ease: "easeInOut" as const
       }
     },
   }
@@ -167,7 +167,7 @@ export function ProductRevealCard({
           alt={name}
           className="h-64 w-full object-contain p-4"
           variants={imageVariants}
-          transition={{ type: "spring", stiffness: 300, damping: 30 }}
+          transition={{ type: "spring" as const, stiffness: 300, damping: 30 }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
         
@@ -245,7 +245,7 @@ export function ProductRevealCard({
               onClick={onAdd}
               whileHover={{ scale: 1.08, y: -2 }}
               whileTap={{ scale: 0.94 }}
-              transition={{ type: "spring", stiffness: 400, damping: 25 }}
+              transition={{ type: "spring" as const, stiffness: 400, damping: 25 }}
               className="flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-bold bg-gradient-to-r from-orange-500 to-red-600 text-white shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 shrink-0"
             >
               <ShoppingCart className="w-4 h-4" />
